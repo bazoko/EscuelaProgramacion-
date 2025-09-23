@@ -1,8 +1,10 @@
 <?php
+include_once (evaluaciones.php);
 class modulos{
 private $unidad;
 private $nombre;
 private $descripcion;
+private $ListaEvaluaciones;
 
 public function getnombre(){
     return $this->nombre;
@@ -22,6 +24,10 @@ public function getdescripcion(){
 }    
 public function setdescripcion($descripcion){
     $this->descripcion = $descripcion;
+}
+
+public function AgregarEvaluaciones (evaluaciones $evaluaciones){
+    $this-> ListaEvaluaciones[]=$evaluaciones;
 }
 
 }

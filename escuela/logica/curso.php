@@ -1,8 +1,11 @@
 <?php
+include_once (modulos.php);
 class curso{
 private $nombre;
 private $codigo;
 private $cantidad;
+private $ListaModulos = [];
+
 
 public function getnombre(){
     return $this->nombre;
@@ -23,6 +26,11 @@ public function getecantidad(){
 public function setcantidad($cantidad){
     $this->cantidad = $cantidad;
 }
+
+public function AgregarModulos (modulos $modulos){
+    $this -> ListaModulos[]=$modulos;
+}
+
 
 }
 ?>
